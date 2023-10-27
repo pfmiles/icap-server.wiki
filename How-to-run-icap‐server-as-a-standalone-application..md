@@ -1,0 +1,1 @@
+* How to run icap-server as a standalone application. 
