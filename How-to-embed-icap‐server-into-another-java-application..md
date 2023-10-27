@@ -1,0 +1,1 @@
+* How to embed icap-server into another java application.
